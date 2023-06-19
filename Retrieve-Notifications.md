@@ -6,6 +6,7 @@ Here you are going to use the 'key' you've provided during the creation.
 
 As response you will have an array of notifications:
  Exemple:
+
 `
 [
   {
