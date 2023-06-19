@@ -28,6 +28,7 @@ As response you will have an array of notifications:
 `
 
 Image of above code:
+
 ![image](https://github.com/SoderJuliano/AbraApi/assets/16232185/173070d3-6b3b-4302-b053-41bab11dd710)
 
 If you'd provide more infos with a custom Notification, you'll need them also to return that one, see below:
