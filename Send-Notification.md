@@ -3,7 +3,8 @@
 Everything you need provide is the title, the message as content and a key.
 _Note that the key you provide will return all the notifications with the same key_
 
-``POST /notifications HTTP/1.1
+`
+POST /notifications HTTP/1.1
 Host: api.abra.com
 Content-Type: application/json
 
@@ -12,7 +13,7 @@ Content-Type: application/json
   "title": "New message",
   "content": "You have received a new message."
 }
-``
+`
 
 ## Custom Notification:
 
