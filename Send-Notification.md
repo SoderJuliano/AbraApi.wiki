@@ -31,7 +31,7 @@ For further costumization you can use extra field in this JSON, see an exemple:
 
 Above code into an image:
 
-![image](https://github.com/SoderJuliano/AbraApi/assets/16232185/bf516f86-96f4-49fd-bde8-f46a693af4d7)
+![image](https://github.com/SoderJuliano/AbraApi/assets/16232185/954ae780-47b6-4119-958f-603139ac9bad)
 
 
 You can add appUrl, user, app and language. The user and appUrl will work as the same way that the 'key' field works, they will be used in combination with the key to retrieve your messages. 
