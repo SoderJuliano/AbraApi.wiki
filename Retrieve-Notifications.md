@@ -31,3 +31,4 @@ If you'd provide more infos with a custom Notification, you'll need them also to
 
 `https://abra-api.top/notifications/retrieve?user=myuser%40gmail.com&url=myapp.url.com&key=%21%40KeyExemple`
 
+Here we will find Notifications for the user, and for the app url site and with the provided key.
