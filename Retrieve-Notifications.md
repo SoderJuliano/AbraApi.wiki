@@ -27,3 +27,7 @@ As response you will have an array of notifications:
 ]
 `
 
+If you'd provide more infos with a custom Notification, you'll need them also to return that one, see below:
+
+`https://abra-api.top/notifications/retrieve?user=myuser%40gmail.com&url=myapp.url.com&key=%21%40KeyExemple`
+
