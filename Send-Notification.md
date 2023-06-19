@@ -30,3 +30,5 @@ For further costumization you can use extra field in this JSON, see an exemple:
 }`
 
 You can add appUrl, user, app and language. The user and appUrl will work as the same way that the 'key' field works, they will be used in combination with the key to retrieve your messages. 
+
+[How retrieve Notifications?](https://github.com/SoderJuliano/AbraApi/wiki/Retrieve-Notifications)
