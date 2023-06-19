@@ -1,0 +1,28 @@
+## This endpoint allows you to retrieve all registered notifications by key.
+
+Here you are going to use the 'key' you've provided during the creation.
+
+`GET /notifications/retrieve?key=!@ExempleKey`
+
+As response you will have an array of notifications:
+ Exemple:
+`
+[
+  {
+    "id": "a462ea672aa0akf4069ac1al",
+    "title": "New message",
+    "content": "You have received a new message.",
+    "dateCreated": "2023-06-11T14:09:49.081Z",
+    "read": false
+  },
+  {
+    "id": "a882ea679aa0akf4069ac1aa",
+    "title": "Profile update",
+    "content": "Your profile has been successfully updated.",
+    "dateCreated": "2023-06-11T14:09:49.081Z",
+    "dateUpdated": "2023-06-11T14:09:49.081Z",
+    "read": true
+  }
+]
+`
+
